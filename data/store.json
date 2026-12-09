@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": "92792702-b275-4a0e-8834-be55bcb9674f",
+      "name": "Kirthik",
+      "email": "kirthiklegend0@gmail.com",
+      "salt": "69e39aa240b041cba121ad7f593a3ce1",
+      "hash": "cc87ac7fe297e5e9271b93105a8fd65dcb0c8f5fb1f85629b867745bef9b9fe973d0d6df4d9f4deb2c09da329c85d6ad7d29a7bd5dd99e5df5247ef8cc35ef9e",
+      "createdAt": "2026-12-09T14:57:33.490Z"
+    }
+  ],
+  "shops": []
+}
