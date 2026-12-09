@@ -1,0 +1,9 @@
+{
+  "name": "SHADE COMMONS \u2014 India",
+  "short_name": "Shade Commons",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06130d",
+  "theme_color": "#071810",
+  "description": "Find welcoming shade stops on your journey."
+}
